@@ -1,0 +1,78 @@
+[
+  {
+    "dataset_page": "https://data.wprdc.org/dataset/parks1",
+    "title": "Parks",
+    "publisher": "City of Pittsburgh",
+    "resource_url": "https://data.wprdc.org/dataset/e298e2ae-07c0-4aa4-a2ca-2c8db845b552/resource/ca4ee6a6-3058-487f-9724-2a335b2d79f2/download/parks.geojson",
+    "resource_id": "ca4ee6a6-3058-487f-9724-2a335b2d79f2",
+    "resource_last_modified": "2026-11-18T08:03:08.144094",
+    "retrieved_at_utc": "2026-12-04T23:12:26.989462+00:00",
+    "file": "parks.geojson",
+    "sha256": "c176fd46836d328510bd07b3fd900a856262b0868981f381620719bee3f345b9",
+    "feature_count": 215,
+    "license": "License not specified",
+    "resource_metadata": {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2021-03-09T21:01:54.390973",
+      "datastore_active": true,
+      "format": "GeoJSON",
+      "hash": "",
+      "id": "ca4ee6a6-3058-487f-9724-2a335b2d79f2",
+      "last_modified": "2026-11-18T08:03:08.144094",
+      "metadata_modified": "2026-11-18T13:03:08.265407",
+      "mimetype": "application/geo+json",
+      "mimetype_inner": null,
+      "name": "GeoJSON",
+      "package_id": "e298e2ae-07c0-4aa4-a2ca-2c8db845b552",
+      "position": 2,
+      "resource_type": null,
+      "size": 2209529,
+      "state": "active",
+      "url": "https://data.wprdc.org/dataset/e298e2ae-07c0-4aa4-a2ca-2c8db845b552/resource/ca4ee6a6-3058-487f-9724-2a335b2d79f2/download/parks.geojson",
+      "url_type": "upload",
+      "tracking_summary": {
+        "total": 0,
+        "recent": 0
+      }
+    }
+  },
+  {
+    "dataset_page": "https://data.wprdc.org/dataset/neighborhoods2",
+    "title": "Neighborhoods",
+    "publisher": "City of Pittsburgh",
+    "resource_url": "https://data.wprdc.org/dataset/e672f13d-71c4-4a66-8f38-710e75ed80a4/resource/4af8e160-57e9-4ebf-a501-76ca1b42fc99/download/neighborhoods.geojson",
+    "resource_id": "4af8e160-57e9-4ebf-a501-76ca1b42fc99",
+    "resource_last_modified": "2026-11-18T08:09:39.267879",
+    "retrieved_at_utc": "2026-12-04T23:12:27.685136+00:00",
+    "file": "neighborhoods.geojson",
+    "sha256": "4d0d660f59c0fc2507d7ec99fe4a3bd47a6fd5e3da2036794ea6e1d7cf8c1f0a",
+    "feature_count": 90,
+    "license": "Creative Commons Attribution",
+    "resource_metadata": {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2021-03-09T21:02:17.560969",
+      "datastore_active": true,
+      "format": "GeoJSON",
+      "hash": "",
+      "id": "4af8e160-57e9-4ebf-a501-76ca1b42fc99",
+      "last_modified": "2026-11-18T08:09:39.267879",
+      "metadata_modified": "2026-11-18T13:09:39.378624",
+      "mimetype": "application/geo+json",
+      "mimetype_inner": null,
+      "name": "GeoJSON",
+      "package_id": "e672f13d-71c4-4a66-8f38-710e75ed80a4",
+      "position": 2,
+      "resource_type": null,
+      "size": 1092656,
+      "state": "active",
+      "url": "https://data.wprdc.org/dataset/e672f13d-71c4-4a66-8f38-710e75ed80a4/resource/4af8e160-57e9-4ebf-a501-76ca1b42fc99/download/neighborhoods.geojson",
+      "url_type": "upload",
+      "tracking_summary": {
+        "total": 0,
+        "recent": 0
+      }
+    }
+  }
+]
