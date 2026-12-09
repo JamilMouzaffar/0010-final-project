@@ -74,5 +74,44 @@
         "recent": 0
       }
     }
+  },
+  {
+    "dataset_page": "https://data.wprdc.org/dataset/libraries",
+    "title": "Library Locations",
+    "publisher": "Carnegie Library of Pittsburgh",
+    "resource_url": "https://data.wprdc.org/datastore/dump/14babf3f-4932-4828-8b49-3c9a03bae6d0",
+    "resource_id": "14babf3f-4932-4828-8b49-3c9a03bae6d0",
+    "resource_last_modified": "2018-09-19",
+    "retrieved_at_utc": null,
+    "file": "libraries.csv",
+    "sha256": null,
+    "feature_count": null,
+    "license": "Open Data Commons Public Domain Dedication and License (PDDL)",
+    "resource_metadata": {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2017-08-15",
+      "datastore_active": true,
+      "description": "Carnegie Library of Pittsburgh locations as of June 9, 2017",
+      "format": "CSV",
+      "hash": "",
+      "id": "14babf3f-4932-4828-8b49-3c9a03bae6d0",
+      "last_modified": "2018-09-19",
+      "metadata_modified": "2023-05-21",
+      "mimetype": "text/csv",
+      "mimetype_inner": null,
+      "name": "Library Locations",
+      "package_id": "5d52127f-3606-4ed9-a019-1daf4381902a",
+      "position": 0,
+      "resource_type": null,
+      "size": null,
+      "state": "active",
+      "url": "https://data.wprdc.org/datastore/dump/14babf3f-4932-4828-8b49-3c9a03bae6d0",
+      "url_type": "datapusher",
+      "tracking_summary": {
+        "total": 0,
+        "recent": 0
+      }
+    }
   }
 ]
