@@ -1,0 +1,37 @@
+{
+  "reviewed_commit": "5686e65f6e7f974b89ce8c83533cae5387407a03",
+  "metrics": [
+    "park coverage",
+    "housing affordability plus growth",
+    "library proximity"
+  ],
+  "common_neighborhoods": 75,
+  "excluded_neighborhoods": [
+    "Allegheny West",
+    "Arlington Heights",
+    "Beltzhoover",
+    "Central Business District",
+    "Chartiers City",
+    "Chateau",
+    "Esplen",
+    "Hazelwood",
+    "Mt. Oliver",
+    "North Shore",
+    "Oakwood",
+    "South Shore",
+    "West End",
+    "Westwood",
+    "Windgap"
+  ],
+  "weights": {
+    "parks": 0.3333333333333333,
+    "housing": 0.3333333333333333,
+    "libraries": 0.3333333333333333
+  },
+  "normalization": "average ranks on the same eligible set; score=100*(N-rank)/(N-1)",
+  "leaders": [
+    "Bedford Dwellings"
+  ],
+  "top_score": 84.009009009,
+  "alternative_normalization_leader": "Bedford Dwellings"
+}

@@ -1,0 +1,91 @@
+neighborhood,has_housing,has_libraries,eligible
+Hays,True,True,True
+Regent Square,True,True,True
+Highland Park,True,True,True
+Squirrel Hill South,True,True,True
+Allegheny Center,True,True,True
+Swisshelm Park,True,True,True
+Perry North,True,True,True
+Duquesne Heights,True,True,True
+Bedford Dwellings,True,True,True
+Beltzhoover,False,True,False
+Allentown,True,True,True
+South Side Slopes,True,True,True
+Glen Hazel,True,True,True
+Mount Washington,True,True,True
+Polish Hill,True,True,True
+Bon Air,True,True,True
+Beechview,True,True,True
+Hazelwood,False,True,False
+Sheraden,True,True,True
+Central Business District,False,True,False
+Central Oakland,True,True,True
+Brookline,True,True,True
+Morningside,True,True,True
+Point Breeze,True,True,True
+Allegheny West,False,True,False
+Overbrook,True,True,True
+South Shore,False,True,False
+Terrace Village,True,True,True
+Elliott,True,True,True
+South Oakland,True,True,True
+North Shore,False,True,False
+Upper Hill,True,True,True
+West End,False,True,False
+Lower Lawrenceville,True,True,True
+Troy Hill,True,True,True
+Point Breeze North,True,True,True
+Brighton Heights,True,True,True
+North Oakland,True,True,True
+Strip District,True,True,True
+Manchester,True,True,True
+Lincoln Place,True,True,True
+Garfield,True,True,True
+St. Clair,True,True,True
+Squirrel Hill North,True,True,True
+East Hills,True,True,True
+Crawford-Roberts,True,True,True
+South Side Flats,True,True,True
+Oakwood,False,True,False
+Stanton Heights,True,True,True
+Carrick,True,True,True
+Spring Garden,True,True,True
+Fineview,True,True,True
+Banksville,True,True,True
+Shadyside,True,True,True
+Spring Hill-City View,True,True,True
+Windgap,False,True,False
+Greenfield,True,True,True
+Perry South,True,True,True
+East Liberty,True,True,True
+Lincoln-Lemington-Belmar,True,True,True
+Arlington,True,True,True
+Homewood South,True,True,True
+Crafton Heights,True,True,True
+Upper Lawrenceville,True,True,True
+Bloomfield,True,True,True
+West Oakland,True,True,True
+Central Lawrenceville,True,True,True
+Middle Hill,True,True,True
+Fairywood,True,True,True
+Chateau,False,True,False
+Homewood North,True,True,True
+Larimer,True,True,True
+Central Northside,True,True,True
+Marshall-Shadeland,True,True,True
+Westwood,False,True,False
+Homewood West,True,True,True
+East Carnegie,True,True,True
+New Homestead,True,True,True
+Chartiers City,False,True,False
+Esplen,False,True,False
+Bluff,True,True,True
+Knoxville,True,True,True
+Arlington Heights,False,True,False
+California-Kirkbride,True,True,True
+East Allegheny,True,True,True
+Friendship,True,True,True
+Mt. Oliver,False,True,False
+Northview Heights,True,True,True
+Ridgemont,True,True,True
+Summer Hill,True,True,True
