@@ -1,0 +1,48 @@
+{
+  "package": {
+    "title": "Housing Indicators",
+    "notes": "Indicators used in community profiles - see https://profiles.wprdc.org/housing",
+    "license_title": "Creative Commons Attribution",
+    "organization": {
+      "id": "4eb88a01-738a-4ca1-96e4-b0bf8d3ec3dc",
+      "name": "wprdc",
+      "title": "Western Pennsylvania Regional Data Center",
+      "type": "organization",
+      "description": "",
+      "image_url": "2024-01-12-205139.726720wprdc-icon3x.png",
+      "created": "2023-05-21T09:15:34.805687",
+      "is_organization": true,
+      "approval_status": "approved",
+      "state": "active"
+    }
+  },
+  "resource": {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "created": "2022-03-08T22:35:17.461983",
+    "datastore_active": true,
+    "description": "",
+    "format": "CSV",
+    "hash": "",
+    "id": "db51cace-52d3-4b75-b21a-59dc77298678",
+    "last_modified": "2022-03-08T22:35:17.374832",
+    "metadata_modified": "2023-05-21T13:42:45.104706",
+    "mimetype": "text/csv",
+    "mimetype_inner": null,
+    "name": "Median 1-2 Unit Homes Median Price in actual $ by tract",
+    "package_id": "3dc68ef8-02e6-43ca-8ec3-adf99b940ef6",
+    "position": 5,
+    "resource_type": null,
+    "revision_id": "bd4673c7-abdb-4235-90b7-aa419644c5d4",
+    "size": 30874,
+    "state": "active",
+    "url": "https://data.wprdc.org/dataset/3dc68ef8-02e6-43ca-8ec3-adf99b940ef6/resource/db51cace-52d3-4b75-b21a-59dc77298678/download/tractmediannoinflation.csv",
+    "url_type": "upload",
+    "tracking_summary": {
+      "total": 0,
+      "recent": 0
+    }
+  },
+  "download_sha256": "94318e0379f9eac06426d7287f383d8bffae05bbb7061867cbb2efc5b51393f9",
+  "local_sha256": "94318e0379f9eac06426d7287f383d8bffae05bbb7061867cbb2efc5b51393f9"
+}

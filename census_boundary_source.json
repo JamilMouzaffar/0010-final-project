@@ -1,0 +1,5 @@
+{
+  "url": "https://www2.census.gov/geo/tiger/TIGER2010/TRACT/2010/tl_2010_42003_tract10.zip",
+  "sha256": "b428d38f08329be50fd0eb4b52e10cce6665bb17c037b30fe2d6d282ada8c88f",
+  "purpose": "2010 Allegheny County census tract boundaries; used by the existing housing method"
+}

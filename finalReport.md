@@ -2,6 +2,8 @@
 
 **Team B.A.G (books, affordable, and green), Group 31**
 
+**Runnable combined report and presentation:** [Open the notebook](combined_ranking_verified.ipynb).
+
 ---
 
 ## 1. Introduction

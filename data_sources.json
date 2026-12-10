@@ -84,8 +84,8 @@
     "resource_last_modified": "2018-09-19",
     "retrieved_at_utc": null,
     "file": "libraries.csv",
-    "sha256": null,
-    "feature_count": null,
+    "sha256": "19236345476baace539b577ee394be0f1cdfa3c75c2c336f1e371f9d09eed59c",
+    "feature_count": 19,
     "license": "Open Data Commons Public Domain Dedication and License (PDDL)",
     "resource_metadata": {
       "cache_last_updated": null,
@@ -112,6 +112,8 @@
         "total": 0,
         "recent": 0
       }
-    }
+    },
+    "verified_at_utc": "2026-12-10T03:54:09.992056+00:00",
+    "verification_note": "All CSV rows and fields exactly match the official WPRDC dump fetched during review; byte formatting differs from the dump."
   }
 ]
