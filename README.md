@@ -15,13 +15,7 @@ We ranked Pittsburgh neighborhoods by combining park coverage, housing affordabi
 | Jamil Mouzaffar | jam1292@pitt.edu | Housing + final report | `housing_submetric.ipynb`, combined report |
 | Gage Arcaro | gra53@pitt.edu | Library proximity | `gra53_libraries.ipynb` |
 
-**Open for the presentation:** [combined_ranking_verified.ipynb](combined_ranking_verified.ipynb). This is the combined report with runnable code, plots, and all three personal conclusions.
 
-**Offline reading / presentation:** download and open [Presentation.html](Presentation.html) in a browser.
-
-**Suggested speaking order:** [Presentation_Run_Order.txt](Presentation_Run_Order.txt).
-
-**Full ranking:** [combined_neighborhood_ranking.csv](combined_neighborhood_ranking.csv).
 Final report: [finalReport.md](finalReport.md)
 
 ## Datasets
