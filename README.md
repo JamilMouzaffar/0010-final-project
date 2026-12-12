@@ -29,11 +29,6 @@ Final report: [finalReport.md](finalReport.md)
 
 Download details and file hashes are recorded in `data_sources.json`.
 
-## How to run
-
-1. Use the existing `parks_requirements.txt` environment.
-2. Run, in any order: the parks, housing, and libraries notebooks. Each exports a `*_scores.csv`.
-3. Run [combined_ranking_verified.ipynb](combined_ranking_verified.ipynb). It needs `parks_scores.csv`, `housing_scores.csv`, and `libraries_scores.csv` in the same folder.
 
 The original Census boundary file `tl_2010_42003_tract10.zip` is included for offline housing reproduction. If it is absent, the housing notebook downloads the original Census URL.
 
