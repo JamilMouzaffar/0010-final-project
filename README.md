@@ -27,13 +27,6 @@ Final report: [finalReport.md](finalReport.md)
 | Library Locations (19 rows, June 2017 snapshot) | Carnegie Library of Pittsburgh | Library proximity | https://data.wprdc.org/dataset/libraries |
 | Housing Indicators: median 1–2 unit home sale prices by tract, 2012–2021, not inflation-adjusted | WPRDC | Housing affordability and growth | https://data.wprdc.org/dataset/housing-indicators |
 
-Download details and file hashes are recorded in `data_sources.json`.
-
-
-The original Census boundary file `tl_2010_42003_tract10.zip` is included for offline housing reproduction. If it is absent, the housing notebook downloads the original Census URL.
-
-Executed outputs are stored in all four notebooks, so GitHub can show the report and figures without running Python. Source data are frozen local snapshots; the historical dates are described in the notebooks.
-
 ## Method summary
 
 Rank each metric over the same 75 neighborhoods (average ranks for ties), convert to `100 × (75 − rank) / 74`, and average the three scores at 1/3 each. Full details and limitations are in [finalReport.md](finalReport.md).
